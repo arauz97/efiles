@@ -740,10 +740,11 @@ impl St {
     fn finish(&self, out: Option<Outcome>) {
         let cb = self.done.borrow_mut().take();
         if let Some(cb) = cb {
-            cb(out);
             if let Some(w) = self.win.upgrade() {
+                w.set_visible(false);
                 w.close();
             }
+            cb(out);
         }
     }
 }

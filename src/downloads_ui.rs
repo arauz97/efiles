@@ -724,7 +724,7 @@ impl Form {
 fn form_window(ctx: &Rc<Ctx>, title: &str, ok: &str, form: &Form, on_ok: impl Fn() -> bool + 'static) -> adw::Window {
     let win = adw::Window::new();
     win.set_transient_for(Some(&ctx.window));
-    win.set_modal(true);
+    win.set_destroy_with_parent(true);
     win.set_title(Some(&crate::i18n::tr(title)));
     win.set_default_size(560, 640);
     let tv = gtk::Box::new(gtk::Orientation::Vertical, 0);
@@ -753,11 +753,14 @@ fn form_window(ctx: &Rc<Ctx>, title: &str, ok: &str, form: &Form, on_ok: impl Fn
     let w = win.clone();
     cancel.connect_clicked(move |_| w.close());
     let w = win.clone();
+    let okb3 = okb.clone();
     okb.connect_clicked(move |_| {
+        okb3.set_sensitive(false);
         if on_ok() {
-            // Se oculta y destruye al instante (sin esperar a nada más) para que nunca quede a la vista.
             w.set_visible(false);
-            w.destroy();
+            w.close();
+        } else {
+            okb3.set_sensitive(true);
         }
     });
     let w = win.clone();
@@ -780,15 +783,26 @@ pub fn new_download_dialog(ctx: &Rc<Ctx>, url: &str) {
 }
 
 pub fn new_download_dialog_with(ctx: &Rc<Ctx>, url: &str, pre: Option<&Request>) {
+    // Un solo diálogo «Nueva descarga» manual a la vez (antes de construir widgets o leer portapapeles).
+    if pre.is_none() {
+        if let Some(w) = NEW_DIALOG.with(|d| d.borrow().as_ref().and_then(|w| w.upgrade())) {
+            if w.is_visible() {
+                w.present();
+                return;
+            }
+        }
+    }
     let form = Rc::new(Form::new(ctx, None, pre));
+    let clip_cancel = gio::Cancellable::new();
     if pre.is_some() {
         // Ya viene con enlace.
     } else if !url.is_empty() {
         form.urls.buffer().set_text(url);
     } else if let Some(d) = gtk::gdk::Display::default() {
-        // Si el portapapeles trae un enlace, se propone.
-        let f2 = form.clone();
-        d.clipboard().read_text_async(gio::Cancellable::NONE, move |r| {
+        // Si el portapapeles trae un enlace, se propone (cancelable si se cierra la ventana).
+        let f2 = Rc::downgrade(&form);
+        d.clipboard().read_text_async(Some(&clip_cancel), move |r| {
+            let Some(f2) = f2.upgrade() else { return };
             if let Ok(Some(t)) = r {
                 let t = t.trim().to_string();
                 let l = t.to_ascii_lowercase();
@@ -800,13 +814,6 @@ pub fn new_download_dialog_with(ctx: &Rc<Ctx>, url: &str, pre: Option<&Request>)
                 }
             }
         });
-    }
-    // Un solo diálogo «Nueva descarga» manual a la vez.
-    if pre.is_none() {
-        if let Some(w) = NEW_DIALOG.with(|d| d.borrow().as_ref().and_then(|w| w.upgrade())) {
-            w.present();
-            return;
-        }
     }
     let (f2, c2) = (form.clone(), ctx.clone());
     let win = form_window(ctx, "Nueva descarga", "Descargar", &form, move || {
@@ -839,9 +846,17 @@ pub fn new_download_dialog_with(ctx: &Rc<Ctx>, url: &str, pre: Option<&Request>)
         });
         true
     });
-    if pre.is_none() {
+    let is_manual = pre.is_none();
+    if is_manual {
         NEW_DIALOG.with(|d| *d.borrow_mut() = Some(win.downgrade()));
     }
+    win.connect_close_request(move |_| {
+        clip_cancel.cancel();
+        if is_manual {
+            NEW_DIALOG.with(|d| *d.borrow_mut() = None);
+        }
+        glib::Propagation::Proceed
+    });
     win.present();
     form.urls.grab_focus();
 }
