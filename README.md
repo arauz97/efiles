@@ -8,6 +8,21 @@ vista de iconos y de lista con filas alternas, barra de ruta y estado inferior, 
 
 Requisitos: GTK 4.8+ y libadwaita 1.2+ (Debian 12 y 13, Ubuntu 23.04+, Fedora, Arch…).
 
+Instalación rápida en una sola línea:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/arauz97/efiles/main/install.sh | bash
+```
+
+Solo para tu usuario (`~/.local`) o para desinstalar:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/arauz97/efiles/main/install.sh | bash -s -- --user
+curl -fsSL https://raw.githubusercontent.com/arauz97/efiles/main/install.sh | bash -s -- --uninstall
+```
+
+Desde el código fuente local:
+
 ```bash
 ./install.sh            # instala dependencias, compila e instala en /usr/local (usa sudo)
 ./install.sh --user     # instala solo para tu usuario en ~/.local

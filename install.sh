@@ -1,10 +1,41 @@
 #!/usr/bin/env bash
 # Instalador de Efiles: instala dependencias, compila e instala.
+#   curl -fsSL https://raw.githubusercontent.com/arauz97/efiles/main/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/arauz97/efiles/main/install.sh | bash -s -- --user
 #   ./install.sh            instalación para todo el sistema (/usr/local, usa sudo)
 #   ./install.sh --user     instalación solo para tu usuario (~/.local)
 #   ./install.sh --uninstall [--user]
 set -euo pipefail
-cd "$(dirname "$0")"
+
+REPO_URL="${EFILES_REPO_URL:-https://github.com/arauz97/efiles}"
+BRANCH="${EFILES_BRANCH:-main}"
+TMP_SRC=""
+cleanup() { [ -n "$TMP_SRC" ] && rm -rf "$TMP_SRC"; }
+trap cleanup EXIT
+
+SCRIPT_DIR=""
+if [ -n "${BASH_SOURCE[0]:-}" ] && [ -f "${BASH_SOURCE[0]}" ]; then
+  SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+fi
+
+if [ -n "$SCRIPT_DIR" ] && [ -f "$SCRIPT_DIR/Cargo.toml" ] && [ -f "$SCRIPT_DIR/Makefile" ]; then
+  cd "$SCRIPT_DIR"
+elif [ -f "./Cargo.toml" ] && [ -f "./Makefile" ]; then
+  :
+else
+  TMP_SRC="$(mktemp -d)"
+  echo "Descargando Efiles ($BRANCH)…"
+  if command -v curl >/dev/null && command -v tar >/dev/null; then
+    curl -fsSL "$REPO_URL/archive/refs/heads/$BRANCH.tar.gz" | tar -xz -C "$TMP_SRC"
+    cd "$TMP_SRC"/efiles-*
+  elif command -v git >/dev/null; then
+    git clone --depth 1 --branch "$BRANCH" "$REPO_URL.git" "$TMP_SRC/efiles"
+    cd "$TMP_SRC/efiles"
+  else
+    echo "Error: se necesita curl + tar (o git) para descargar Efiles." >&2
+    exit 1
+  fi
+fi
 
 USER_MODE=0; UNINSTALL=0
 for a in "$@"; do
