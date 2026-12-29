@@ -76,11 +76,27 @@ if ! pkg-config --exists gtk4 libadwaita-1 2>/dev/null; then
   echo "Instalando dependencias del sistema…"; install_deps
 fi
 
-if ! command -v cargo >/dev/null; then
-  echo "Instalando Rust (rustup)…"
-  curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y --profile minimal
-  # shellcheck disable=SC1091
-  . "$HOME/.cargo/env"
+rustc_ok() {
+  command -v rustc >/dev/null 2>&1 || return 1
+  local v major minor
+  v="$(rustc --version | awk '{print $2}')"
+  major="${v%%.*}"
+  minor="${v#*.}"; minor="${minor%%.*}"
+  [ "${major:-0}" -gt 1 ] || { [ "${major:-0}" -eq 1 ] && [ "${minor:-0}" -ge 88 ]; }
+}
+
+if ! command -v cargo >/dev/null || ! rustc_ok; then
+  if command -v rustup >/dev/null; then
+    echo "Actualizando Rust (rustup)…"
+    rustup toolchain install stable
+    rustup default stable
+  else
+    echo "Instalando Rust ≥ 1.88 (rustup)…"
+    curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y --profile minimal
+    # shellcheck disable=SC1091
+    [ -f "$HOME/.cargo/env" ] && . "$HOME/.cargo/env"
+  fi
+  export PATH="$HOME/.cargo/bin:$PATH"
 fi
 
 make build
