@@ -21,7 +21,7 @@ else
 ENGINE   = target/engine/7zz
 endif
 
-.PHONY: all build engine install uninstall deb set-default set-portal clean test
+.PHONY: all build engine install install-files uninstall deb set-default set-portal clean test
 
 all: build
 
@@ -35,7 +35,9 @@ target/engine/7zz:
 
 engine: $(ENGINE)
 
-install: build engine
+install: build install-files
+
+install-files: engine
 	install -Dm755 $(BIN) $(DESTDIR)$(PREFIX)/bin/efiles
 	install -Dm755 $(ENGINE) $(DESTDIR)$(PREFIX)/lib/efiles/7zz
 	install -Dm644 vendor/7zz/LICENSE-7zip.txt $(DESTDIR)$(PREFIX)/share/doc/efiles/7zip/LICENSE-7zip.txt

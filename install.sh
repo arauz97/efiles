@@ -100,7 +100,7 @@ if ! command -v cargo >/dev/null || ! rustc_ok; then
 fi
 
 make build
-$SUDO make install PREFIX="$PREFIX"
+$SUDO make install-files PREFIX="$PREFIX"
 case ":$PATH:" in *":$PREFIX/bin:"*) ;; *) echo "Aviso: añade $PREFIX/bin a tu PATH." ;; esac
 echo "Listo. Ejecuta «efiles» o búscalo en el menú de aplicaciones."
 echo "Para usarlo como gestor de archivos predeterminado: make set-default"
