@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Efiles · Gestor de descargas",
+  "version": "0.8.4",
+  "description": "Envía las descargas del navegador al gestor de descargas de Efiles (progreso, pausa, reanudar, elegir carpeta…).",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAnay51IBf3cuCWb6JVFwGE/6nAn95LQSz6BSdJyUEhevhJ+9X72KCv2cI6megGjux1IeJ2C9/ieabp+p8P2jWv3hsfYvfOGRmw6xTmHq1zYZBfzwcOL7bk4ofPvJY61G1zJn6+UfpjBm9w5cF+Z/ZFb2WMwBFyjibtmUQmBWCk6Tiv2GNGNxVKQo2YFC44CEGIRSxRTk/uY7FTG18858PT1cd+TibSzi3jgvhfUPGJhZbcqz1qmLtN9yLYSxPiEUulzSiAXr1TsQ0hyQT+zxbdvrjwhD0hIwTxn47SAjqXD+KTwwgECw04qvyi1R4aZN8VroiedrSMaSFrDuIhWQVfwIDAQAB",
+  "icons": { "48": "icon48.png", "128": "icon128.png" },
+  "permissions": ["downloads", "nativeMessaging", "cookies", "contextMenus", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Efiles: recogiendo descargas", "default_icon": { "48": "icon48.png" } }
+}

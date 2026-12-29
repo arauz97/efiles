@@ -1,0 +1,7 @@
+#!/bin/sh
+set -e
+command -v gtk-update-icon-cache >/dev/null 2>&1 && gtk-update-icon-cache -q -t -f /usr/share/icons/hicolor || true
+command -v update-desktop-database >/dev/null 2>&1 && update-desktop-database -q /usr/share/applications || true
+# El selector de archivos en segundo plano es un ayudante sin estado: se reinicia solo con el código nuevo.
+pkill -f -- '--portal-backend' 2>/dev/null || true
+exit 0

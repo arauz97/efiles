@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Efiles
+GenericName=Explorador de archivos
+Comment=Explorador de archivos con diseño de macOS
+Exec=efiles %U
+Icon=org.efiles.Efiles
+Terminal=false
+StartupNotify=true
+Categories=GTK;System;FileTools;FileManager;
+MimeType=inode/directory;
+Keywords=archivos;carpetas;files;folders;finder;efiles;

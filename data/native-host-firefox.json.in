@@ -1,0 +1,7 @@
+{
+  "name": "org.efiles.downloader",
+  "description": "Efiles: gestor de descargas",
+  "path": "@LIBDIR@/efiles/native-host",
+  "type": "stdio",
+  "allowed_extensions": ["efiles-downloader@efiles.org"]
+}

@@ -1,0 +1,455 @@
+Cancelar	Cancel
+Renombrar	Rename
+Renombrar en lote	Batch rename
+Reglas	Rules
+Plantilla	Template
+Buscar texto	Find text
+Reemplazar por	Replace with
+Numeración: empezar en	Numbering: start at
+Numeración: dígitos	Numbering: digits
+Mayúsculas y minúsculas	Upper and lower case
+Sin cambios	No change
+minúsculas	lowercase
+Tipo Título	Title Case
+Normalizar nombres	Normalize names
+Vista previa	Preview
+Nombre	Name
+Fecha de modificación	Date modified
+Fecha de acceso	Date accessed
+Fecha de creación	Date created
+Tamaño	Size
+Tipo	Type
+Propietario	Owner
+Permisos	Permissions
+Esta carpeta está vacía	This folder is empty
+Buscar por nombre…	Search by name…
+Todos los tipos	All types
+Documentos	Documents
+Imágenes	Images
+Vídeos	Videos
+Audio	Audio
+Comprimidos	Archives
+Carpetas	Folders
+Esta carpeta y subcarpetas	This folder and subfolders
+Solo esta carpeta	This folder only
+Índice del sistema (LocalSearch)	System index (LocalSearch)
+Resultados de la búsqueda	Search results
+Recientes	Recents
+Papelera	Trash
+Red	Network
+Equipo	Computer
+Sin resultados	No results
+Prueba con otro nombre o cambia los filtros.	Try another name or change the filters.
+La papelera está vacía	The trash is empty
+Sin archivos recientes	No recent files
+No se encontraron equipos en la red	No computers found on the network
+Otros	Other
+Fecha de eliminación	Date deleted
+Restaurar	Restore
+Eliminar permanentemente	Delete permanently
+Vaciar la papelera	Empty trash
+Abrir	Open
+Otra aplicación…	Other application…
+Abrir con	Open with
+Abrir en una pestaña nueva	Open in new tab
+Abrir en una ventana nueva	Open in new window
+Abrir terminal aquí	Open terminal here
+Mostrar en la carpeta contenedora	Show in enclosing folder
+Cortar	Cut
+Copiar	Copy
+Duplicar	Duplicate
+Renombrar…	Rename…
+Renombrar en lote…	Batch rename…
+Etiquetas	Tags
+Quitar etiquetas	Remove tags
+Mover a…	Move to…
+Copiar a…	Copy to…
+Comprimir…	Compress…
+Extraer aquí	Extract here
+Extraer en…	Extract to…
+Añadir a marcadores	Add to bookmarks
+Scripts	Scripts
+Extensiones	Extensions
+Mover a la papelera	Move to trash
+Eliminar permanentemente…	Delete permanently…
+Propiedades	Properties
+Seleccionar todo	Select all
+Invertir selección	Invert selection
+Seleccionar por patrón…	Select by pattern…
+Nueva carpeta	New folder
+Documento de texto vacío	Empty text document
+Nuevo documento	New document
+Pegar	Paste
+Añadir esta carpeta a marcadores	Add this folder to bookmarks
+Mostrar archivos ocultos	Show hidden files
+Mostrar archivos ocultos (Ctrl+H)	Show hidden files (Ctrl+H)
+Buscando…	Searching…
+Guardar	Save
+Escritorio	Desktop
+Descargas	Downloads
+Música	Music
+Atrás	Back
+Atrás (clic derecho: historial)	Back (right-click: history)
+Adelante	Forward
+Carpeta superior (Alt+↑)	Parent folder (Alt+↑)
+Ruta de la carpeta	Folder path
+Buscar	Search
+Aceptar	OK
+Carpeta	Folder
+Omitir	Skip
+Conservar ambos	Keep both
+Aplicar a todos los conflictos	Apply to all conflicts
+Reemplazar	Replace
+¿Reemplazar?	Replace?
+¿Reemplazar el elemento?	Replace the item?
+Extraer todo…	Extract all…
+Abrir con otra aplicación	Open with another application
+Leyendo contenido…	Reading contents…
+Muy pequeño	Very small
+Pequeño	Small
+Mediano	Medium
+Grande	Large
+Muy grande	Very large
+Eliminar	Delete
+¿Eliminar permanentemente?	Delete permanently?
+¿Vaciar la papelera?	Empty the trash?
+Vaciar papelera	Empty trash
+Papelera vaciada	Trash emptied
+Todos los elementos de la papelera se eliminarán de forma permanente.	All items in the trash will be permanently deleted.
+Estos elementos no se pueden enviar a la papelera en su ubicación. ¿Quieres eliminarlos de forma permanente? Esta acción no se puede deshacer.	These items can't be moved to the trash from their location. Do you want to delete them permanently? This can't be undone.
+Operación deshecha	Operation undone
+Operación rehecha	Operation redone
+No hay nada que deshacer	Nothing to undo
+No hay nada que rehacer	Nothing to redo
+No hay nada que pegar	Nothing to paste
+No se puede pegar en esta ubicación	Can't paste in this location
+La carpeta de destino no existe	The destination folder doesn't exist
+No se puede copiar o mover una carpeta dentro de sí misma	Can't copy or move a folder into itself
+Moviendo elementos…	Moving items…
+Copiando elementos…	Copying items…
+Movido	Moved
+Copiado	Copied
+No se pudo completar la operación	The operation couldn't be completed
+No se pudo eliminar	Couldn't delete
+No se pudieron eliminar algunos elementos	Some items couldn't be deleted
+Ubicación original desconocida	Original location unknown
+No se pudo renombrar	Couldn't rename
+Carpeta sin título	Untitled folder
+Crear	Create
+No se pudo crear la carpeta	Couldn't create the folder
+No se pudo crear el documento	Couldn't create the document
+Seleccionar	Select
+Archivo	File
+Comprimir	Compress
+Comprimiendo…	Compressing…
+No se pudo comprimir	Couldn't compress
+No se pudo extraer	Couldn't extract
+Mostrar	Show
+Ejecutar	Run
+Ejecutar en terminal	Run in terminal
+No se pudo ejecutar el archivo	Couldn't run the file
+Es un archivo ejecutable. Puedes ejecutarlo o mostrar su contenido.	This is an executable file. You can run it or display its contents.
+No hay ninguna aplicación para abrir este archivo	No application available to open this file
+Elegir…	Choose…
+Elige la aplicación predeterminada para este tipo de archivo	Choose the default application for this file type
+No se encontró ninguna terminal instalada	No terminal found
+El comando terminó con error	The command finished with an error
+Preferencias	Preferences
+General	General
+Comportamiento	Behavior
+Abrir con un solo clic	Open with a single click
+Si está desactivado, se abre con doble clic	If off, items open with a double click
+Archivos ejecutables	Executable files
+Qué hacer al abrir un programa o script	What to do when opening a program or script
+Preguntar	Ask
+Mostrar contenido	Show contents
+Carpetas antes que archivos	Folders before files
+Carpetas primero	Folders first
+Extensiones de Nautilus	Nautilus extensions
+Carga las extensiones instaladas (requiere libnautilus-extension-4; se aplica al reiniciar)	Loads installed extensions (requires libnautilus-extension-4; applies on restart)
+Explorador de archivos predeterminado	Default file manager
+Usar Efiles para abrir carpetas	Use Efiles to open folders
+Efiles es el explorador predeterminado	Efiles is the default file manager
+Restablecer	Reset
+Establecer	Set
+Se ha restablecido el explorador predeterminado del sistema	The system default file manager has been restored
+Efiles es ahora el explorador predeterminado	Efiles is now the default file manager
+Selector de archivos del sistema	System file chooser
+Cuando un navegador u otra aplicación pida abrir o guardar un archivo, se mostrará Efiles.	When a browser or other app asks to open or save a file, Efiles will be shown.
+Usar Efiles al abrir y guardar archivos	Use Efiles to open and save files
+Se aplica a las aplicaciones que usan xdg-desktop-portal; ciérralas y ábrelas de nuevo	Applies to apps that use xdg-desktop-portal; close and reopen them
+Efiles es ahora el selector de archivos del sistema	Efiles is now the system file chooser
+Se ha restablecido el selector de archivos del sistema	The system file chooser has been restored
+Probar el selector	Test the chooser
+Abre el selector tal como lo verán las demás aplicaciones	Opens the chooser the way other apps will see it
+Probar	Test
+Prueba del selector	Chooser test
+Cancelado	Cancelled
+Vista	View
+Mostrar extensiones de archivo	Show file extensions
+Mostrar extensiones	Show extensions
+Mostrar miniaturas	Show thumbnails
+Vistas previas de imágenes, vídeos y documentos	Previews of images, videos and documents
+Tamaño de iconos	Icon size
+Vista predeterminada	Default view
+Iconos	Icons
+Lista	List
+Columnas	Columns
+Galería	Gallery
+Columnas de la vista de lista	List view columns
+Columnas de la lista	List columns
+Búsqueda	Search
+Ámbito predeterminado	Default scope
+Apariencia	Appearance
+Tema	Theme
+Seguir al sistema	Follow system
+Claro	Light
+Oscuro	Dark
+Idioma	Language
+Automático	Automatic
+Se aplica al reiniciar Efiles	Applies after restarting Efiles
+Dimensiones	Dimensions
+Formato	Format
+Fabricante	Manufacturer
+Cámara	Camera
+Objetivo	Lens
+Fecha de captura	Date taken
+Exposición	Exposure
+Apertura	Aperture
+Distancia focal	Focal length
+Software	Software
+Expulsar	Eject
+Desmontar	Unmount
+Favoritos	Favorites
+Marcadores	Bookmarks
+Ubicaciones	Locations
+Conectar con servidor…	Connect to server…
+Renombrar marcador…	Rename bookmark…
+Renombrar marcador	Rename bookmark
+Quitar de marcadores	Remove from bookmarks
+Rojo	Red
+Naranja	Orange
+Amarillo	Yellow
+Verde	Green
+Azul	Blue
+Morado	Purple
+Gris	Gray
+Ubicación de red	Network location
+Acceso directo	Shortcut
+Documento	Document
+Imagen	Image
+Sin fecha	No date
+Hoy	Today
+Ayer	Yesterday
+Últimos 7 días	Last 7 days
+Últimos 30 días	Last 30 days
+Este año	This year
+Más antiguos	Older
+El nombre no puede estar vacío	The name can't be empty
+Ese nombre no es válido	That name isn't valid
+El nombre no puede contener «/»	The name can't contain "/"
+El nombre contiene caracteres no válidos	The name contains invalid characters
+El nombre es demasiado largo (máximo 255 bytes)	The name is too long (255 bytes maximum)
+Mostrar la barra lateral (F9)	Show sidebar (F9)
+Ocultar la barra lateral (F9)	Hide sidebar (F9)
+Ir a la carpeta… (Ctrl+L)	Go to folder… (Ctrl+L)
+Ruta o dirección (sftp://, smb://, …)	Path or address (sftp://, smb://, …)
+Ordenar, agrupar y mostrar	Sort, group and show
+Como iconos (Ctrl+1)	As icons (Ctrl+1)
+Como lista (Ctrl+2)	As list (Ctrl+2)
+Como columnas (Ctrl+3)	As columns (Ctrl+3)
+Como galería (Ctrl+4)	As gallery (Ctrl+4)
+Como iconos	As icons
+Como lista	As list
+Como columnas	As columns
+Como galería	As gallery
+Iconos más grandes	Larger icons
+Iconos más pequeños	Smaller icons
+Tamaño predeterminado	Default size
+Mostrar panel de información	Show info panel
+Ocultar panel de información	Hide info panel
+Vista rápida	Quick Look
+Nueva pestaña	New tab
+Nueva ventana	New window
+Deshacer	Undo
+Rehacer	Redo
+Atajos de teclado	Keyboard shortcuts
+Acerca de Efiles	About Efiles
+Permitir ejecutar como programa	Allow executing as program
+Propiedades de la carpeta	Folder properties
+Aplicar a los elementos contenidos	Apply to enclosed items
+Modo octal	Octal mode
+Nombre del archivo	File name
+Guardar como:	Save as:
+Información	Information
+Abrir con otra aplicación	Open with another application
+Sin elementos	No items
+Esa carpeta no existe o no es accesible	That folder doesn't exist or isn't accessible
+No se encuentra esa ruta	That path can't be found
+No se pudo abrir la ubicación	Couldn't open the location
+Restaura el elemento para poder abrirlo	Restore the item to open it
+Usa «Conectar con servidor…» para añadir uno.	Use "Connect to server…" to add one.
+La carpeta ya no existe; se ha vuelto a la carpeta superior	The folder no longer exists; went back to the parent folder
+¿Usar Efiles como explorador de archivos predeterminado?	Use Efiles as the default file manager?
+Acción	Actions
+Acciones	Actions
+Ámbito de búsqueda	Search scope
+Vista en columnas	Columns view
+Vista de galería	Gallery view
+Espacio	Space
+Panel de información	Info panel
+Vista de iconos	Icon view
+Vista de lista	List view
+Nueva carpeta (Ctrl+Mayús+N)	New folder (Ctrl+Shift+N)
+Selecciona algo para copiarlo	Select something to copy it
+Cortado:	Cut:
+Copiado:	Copied:
+Movido:	Moved:
+No se puede crear una carpeta aquí	Can't create a folder here
+Arrastrar en un espacio vacío	Drag in an empty area
+Seleccionar con un rectángulo	Select with a rectangle
+Clic en un espacio vacío	Click in an empty area
+Quitar la selección	Clear the selection
+No se puede copiar o mover una carpeta dentro de sí misma	Can't copy or move a folder into itself
+ZIP (.zip) — compatible con todo	ZIP (.zip) — compatible with everything
+7z (.7z) — máxima compresión	7z (.7z) — maximum compression
+TAR (.tar) — sin compresión	TAR (.tar) — no compression
+TAR + GZIP (.tar.gz)	TAR + GZIP (.tar.gz)
+TAR + XZ (.tar.xz)	TAR + XZ (.tar.xz)
+TAR + BZIP2 (.tar.bz2)	TAR + BZIP2 (.tar.bz2)
+WIM (.wim) — imagen de Windows	WIM (.wim) — Windows image
+GZIP (.gz) — un solo archivo	GZIP (.gz) — single file
+XZ (.xz) — un solo archivo	XZ (.xz) — single file
+BZIP2 (.bz2) — un solo archivo	BZIP2 (.bz2) — single file
+Rápida (menos compresión)	Fast (less compression)
+Máxima (más lenta)	Maximum (slower)
+Comprimiendo…	Compressing…
+Extrayendo…	Extracting…
+Operación cancelada	Operation cancelled
+No se pudo comprimir	Couldn't compress
+No se pudo extraer	Couldn't extract
+Extraer aquí	Extract here
+Extraer todo…	Extract all…
+El archivo está protegido con contraseña (aún no se admiten contraseñas).	The archive is password-protected (passwords aren't supported yet).
+No es un archivo comprimido compatible o está dañado.	Not a supported archive or it is damaged.
+No hay espacio suficiente en el disco.	Not enough disk space.
+Permiso denegado.	Permission denied.
+No se encontró el motor de compresión (7zz). Reinstala Efiles.	The compression engine (7zz) wasn't found. Reinstall Efiles.
+Este formato solo comprime un único archivo (no carpetas)	This format only compresses a single file (not folders)
+Los elementos deben estar en la misma carpeta	Items must be in the same folder
+Abriendo…	Opening…
+Contenido de «{}» — solo lectura (los cambios no se guardan en el archivo)	Contents of “{}” — read-only (changes are not saved to the archive)
+No se pudo abrir el archivo comprimido	Could not open the archive
+Descargas (Ctrl+J)	Downloads (Ctrl+J)
+Gestor de descargas	Download manager
+Nueva descarga…	New download…
+Nueva descarga	New download
+Integración con navegadores…	Browser integration…
+Integración con navegadores	Browser integration
+Descarga completada	Download complete
+Error en la descarga	Download failed
+En cola	Queued
+Conectando…	Connecting…
+de	of
+restantes	remaining
+conexiones	connections
+límite	limit
+En pausa	Paused
+el servidor no permite reanudar: empezará de nuevo	the server does not allow resuming: it will start over
+Completada	Completed
+Error	Error
+Cancelada	Cancelled
+activa	active
+activas	active
+descargas activas	active downloads
+Pausar todo	Pause all
+Reanudar todo	Resume all
+Quitar de la lista las terminadas	Remove finished from the list
+Ajustes del gestor de descargas	Download manager settings
+Sin descargas	No downloads
+Las descargas de tus navegadores aparecerán aquí cuando instales la extensión (Acción ▸ Integración con navegadores). También puedes pulsar «Nueva descarga» y pegar un enlace.	Downloads from your browsers will appear here once you install the extension (Action ▸ Browser integration). You can also press “New download” and paste a link.
+Más opciones	More options
+Pausar	Pause
+Reanudar	Resume
+Reintentar	Retry
+Mostrar en la carpeta	Show in folder
+Opciones avanzadas…	Advanced options…
+Copiar enlace	Copy link
+Enlace copiado	Link copied
+Quitar de la lista	Remove from list
+Quitar y borrar el archivo	Remove and delete file
+¿Borrar el archivo descargado?	Delete the downloaded file?
+Se eliminará del disco de forma permanente.	It will be permanently deleted from disk.
+Borrar	Delete
+Archivo borrado	File deleted
+El archivo ya no existe	The file no longer exists
+Enlace	Link
+Enlaces (uno por línea)	Links (one per line)
+Guardar en	Save to
+Carpeta de descarga	Download folder
+Nombre del archivo (opcional)	File name (optional)
+Opciones avanzadas	Advanced options
+Conexiones, límite de velocidad, cabeceras y suma de verificación	Connections, speed limit, headers and checksum
+Conexiones simultáneas	Simultaneous connections
+Más conexiones aceleran servidores que lo permiten	More connections speed up servers that allow it
+Límite de velocidad (KiB/s)	Speed limit (KiB/s)
+0 = sin límite	0 = unlimited
+Página de origen (Referer)	Origin page (Referer)
+Cookies	Cookies
+Agente de usuario (User-Agent)	User agent (User-Agent)
+Suma de verificación (MD5, SHA-1, SHA-256 o SHA-512)	Checksum (MD5, SHA-1, SHA-256 or SHA-512)
+Añadir en pausa	Add paused
+Descargar	Download
+Escribe o pega un enlace	Type or paste a link
+No se pudo añadir la descarga	Could not add the download
+Opciones de la descarga	Download options
+Aplicar	Apply
+Ajustes de descargas	Download settings
+Valores predeterminados	Defaults
+Conexiones por descarga	Connections per download
+Descargas simultáneas	Simultaneous downloads
+Las demás esperan en cola	The rest wait in the queue
+Límite de velocidad por descarga (KiB/s)	Speed limit per download (KiB/s)
+Avisar al terminar	Notify when finished
+Notificación de escritorio cuando se complete o falle una descarga	Desktop notification when a download completes or fails
+Preguntar dónde guardar las descargas del navegador	Ask where to save browser downloads
+Muestra la carpeta y las opciones antes de empezar cada descarga que llega de un navegador	Shows the folder and options before starting each download coming from a browser
+Navegadores	Browsers
+Instala la extensión para que Firefox, Chrome, Chromium, Brave, Edge… envíen sus descargas a Efiles	Install the extension so Firefox, Chrome, Chromium, Brave, Edge… send their downloads to Efiles
+Para que un navegador entregue sus descargas a Efiles hacen falta dos piezas: el «host» (se instala aquí, con un clic) y la extensión (se carga una vez en el navegador).	For a browser to hand its downloads to Efiles two pieces are needed: the “host” (installed here, with one click) and the extension (loaded once in the browser).
+1. Conectar los navegadores con Efiles	1. Connect browsers to Efiles
+Navegadores detectados	Detected browsers
+No se encontró ningún navegador compatible en tu carpeta personal	No supported browser was found in your home folder
+Instalar la conexión	Install the connection
+Escribe un pequeño archivo en el perfil de cada navegador; no necesita permisos de administrador	Writes a small file in each browser profile; no administrator rights needed
+Instalar	Install
+No se encontró ningún navegador compatible	No supported browser was found
+Conexión instalada en:	Connection installed for:
+No se pudo instalar la conexión	Could not install the connection
+Ruta copiada	Path copied
+Copiar la ruta	Copy path
+Mostrar en Efiles	Show in Efiles
+2. Cargar la extensión en el navegador	2. Load the extension in the browser
+Las extensiones sin firmar solo se pueden cargar en modo desarrollador. Se hace una vez y queda guardada.	Unsigned extensions can only be loaded in developer mode. You do it once and it is kept.
+Chrome, Chromium, Brave, Edge, Vivaldi, Opera	Chrome, Chromium, Brave, Edge, Vivaldi, Opera
+Abre la página de extensiones, activa el modo de desarrollador y carga la carpeta	Open the extensions page, enable developer mode and load the folder
+Pasos	Steps
+1. Escribe chrome://extensions en la barra de direcciones\n2. Activa «Modo de desarrollador»\n3. Pulsa «Cargar descomprimida» y elige esta carpeta:	1. Type chrome://extensions in the address bar\n2. Turn on “Developer mode”\n3. Press “Load unpacked” and choose this folder:
+Carpeta de la extensión	Extension folder
+Firefox y derivados	Firefox and derivatives
+Temporal en cualquier versión; permanente en Developer Edition, Nightly o ESR	Temporary in any version; permanent in Developer Edition, Nightly or ESR
+1. Escribe about:debugging#/runtime/this-firefox\n2. Pulsa «Cargar complemento temporal…» y elige el archivo manifest.json de esta carpeta (se descarga de nuevo cada vez que reinicias Firefox).\nPara dejarlo permanente: en Developer Edition, Nightly o ESR pon xpinstall.signatures.required en false (about:config) y abre el archivo .xpi; o fírmalo gratis como «no listado» en addons.mozilla.org.	1. Type about:debugging#/runtime/this-firefox\n2. Press “Load Temporary Add-on…” and choose the manifest.json file in this folder (it has to be loaded again each time Firefox restarts).\nTo make it permanent: in Developer Edition, Nightly or ESR set xpinstall.signatures.required to false (about:config) and open the .xpi file; or sign it for free as “unlisted” on addons.mozilla.org.
+Archivo .xpi	File .xpi
+Limitaciones	Limitations
+Navegadores Snap y Flatpak	Snap and Flatpak browsers
+Las versiones Snap o Flatpak de los navegadores están aisladas y normalmente no pueden hablar con programas del sistema. Usa la versión .deb o el tar.xz oficial del navegador.	Snap and Flatpak browsers are sandboxed and usually cannot talk to system programs. Use the browser’s .deb package or the official tar.xz.
+Qué se envía a Efiles	What is sent to Efiles
+La dirección de cada descarga, la página de origen y las cookies de ese sitio (para descargas que exigen haber iniciado sesión). Nada sale de tu equipo salvo la propia descarga. Las ventanas privadas no se envían.	The address of each download, the origin page and that site’s cookies (for downloads that require being signed in). Nothing leaves your computer except the download itself. Private windows are not sent.
+Solo se admiten direcciones http:// y https://	Only http:// and https:// addresses are supported
+No se pudo crear la carpeta de destino	Could not create the destination folder
+El archivo cambió en el servidor (416)	The file changed on the server (416)
+La conexión se cerró antes de terminar	The connection closed before finishing
+El servidor dejó de admitir reanudar o el archivo cambió	The server stopped supporting resume or the file changed
+La suma de verificación no coincide	The checksum does not match
+La dirección no tiene servidor	The address has no server
+La dirección contiene espacios	The address contains spaces

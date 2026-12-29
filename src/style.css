@@ -1,0 +1,423 @@
+/* Apariencia inspirada en macOS Finder */
+@define-color finder_accent #0a84ff;
+
+window.efiles {
+  border-radius: 12px;
+}
+
+/* Barra lateral translúcida */
+.sidebar-pane {
+  background-color: alpha(@window_bg_color, 0.0);
+  background-image: linear-gradient(to bottom, alpha(#8a94a6, 0.16), alpha(#8a94a6, 0.10));
+  border-right: 1px solid alpha(currentColor, 0.09);
+}
+.sidebar-pane .sb-header {
+  font-size: 11px;
+  font-weight: 700;
+  color: alpha(currentColor, 0.5);
+  padding: 14px 16px 3px 16px;
+}
+.sidebar-pane listview,
+.sidebar-pane list {
+  background: transparent;
+}
+.sidebar-pane row.sb-row {
+  margin: 1px 10px;
+  padding: 0;
+  border-radius: 7px;
+  min-height: 28px;
+}
+.sidebar-pane row.sb-row:hover {
+  background-color: alpha(currentColor, 0.06);
+}
+.sidebar-pane row.sb-row:selected {
+  background-color: alpha(currentColor, 0.13);
+}
+.sidebar-pane row.sb-row:selected image.sb-icon {
+  color: @finder_accent;
+}
+.sidebar-pane image.sb-icon {
+  color: @finder_accent;
+  opacity: 0.95;
+  -gtk-icon-size: 16px;
+}
+.sidebar-pane .sb-label {
+  font-size: 13px;
+}
+.sidebar-pane .eject-btn {
+  min-height: 20px;
+  min-width: 20px;
+  padding: 0;
+  margin-right: 6px;
+  opacity: 0.6;
+}
+
+/* Barra de título */
+headerbar.finder-header {
+  background: alpha(@headerbar_bg_color, 0.92);
+  box-shadow: inset 0 -1px alpha(currentColor, 0.09);
+  min-height: 52px;
+}
+headerbar.finder-header .window-title {
+  font-weight: 700;
+  font-size: 14px;
+}
+headerbar.finder-header button.flat {
+  border-radius: 7px;
+}
+headerbar.finder-header .linked > button {
+  min-width: 30px;
+}
+.sidebar-header {
+  background: transparent;
+  box-shadow: none;
+  min-height: 52px;
+}
+
+/* Cuadrícula de iconos */
+gridview.file-grid {
+  padding: 10px 14px;
+  background: transparent;
+}
+gridview.file-grid > child {
+  padding: 4px;
+  margin: 2px;
+  border-radius: 10px;
+  background: transparent;
+  outline: none;
+}
+gridview.file-grid > child:selected {
+  background: transparent;
+}
+gridview.file-grid > child:hover .icon-wrap {
+  background-color: alpha(currentColor, 0.045);
+}
+gridview.file-grid > child .icon-wrap {
+  padding: 5px;
+  border-radius: 9px;
+}
+gridview.file-grid > child:selected .icon-wrap {
+  background-color: alpha(currentColor, 0.14);
+}
+gridview.file-grid > child .file-name {
+  font-size: 12px;
+  padding: 1px 6px;
+  border-radius: 5px;
+}
+gridview.file-grid > child:selected .file-name {
+  background-color: @finder_accent;
+  color: white;
+}
+gridview.file-grid:focus-within > child:selected .icon-wrap {
+  background-color: alpha(currentColor, 0.18);
+}
+.hidden-file {
+  opacity: 0.55;
+}
+
+/* Vista de lista */
+columnview.file-list {
+  background: transparent;
+}
+columnview.file-list > listview > row {
+  padding: 0 6px;
+  min-height: 26px;
+  margin: 0 8px;
+  border-radius: 6px;
+}
+columnview.file-list > listview > row:nth-child(even) {
+  background-color: alpha(currentColor, 0.035);
+}
+columnview.file-list > listview > row:selected {
+  background-color: @finder_accent;
+  color: white;
+}
+columnview.file-list > listview > row:selected .dim-cell {
+  color: alpha(white, 0.85);
+}
+columnview.file-list > header {
+  background: transparent;
+  box-shadow: inset 0 -1px alpha(currentColor, 0.09);
+}
+columnview.file-list > header > button {
+  font-size: 12px;
+  font-weight: 500;
+  color: alpha(currentColor, 0.65);
+  min-height: 26px;
+}
+.dim-cell {
+  color: alpha(currentColor, 0.6);
+  font-size: 12px;
+}
+.name-cell {
+  padding: 2px 0;
+}
+
+/* Búsqueda */
+.search-box {
+  padding: 8px 14px;
+  background: alpha(currentColor, 0.03);
+  box-shadow: inset 0 -1px alpha(currentColor, 0.08);
+}
+
+/* Barra inferior */
+.bottom-bar {
+  background: alpha(@headerbar_bg_color, 0.7);
+  box-shadow: inset 0 1px alpha(currentColor, 0.09);
+}
+.bottom-bar .pathbar {
+  padding: 3px 10px 0 10px;
+}
+.path-button {
+  padding: 1px 6px;
+  min-height: 22px;
+  font-size: 12px;
+  border-radius: 6px;
+  color: alpha(currentColor, 0.7);
+}
+.path-button.current {
+  color: currentColor;
+  font-weight: 600;
+}
+.path-sep {
+  opacity: 0.4;
+  font-size: 12px;
+}
+.status-label {
+  font-size: 11px;
+  padding: 1px 12px 6px 12px;
+}
+
+/* Pestañas */
+tabbar.finder-tabs {
+  box-shadow: inset 0 -1px alpha(currentColor, 0.09);
+}
+
+/* Diálogos y ventanas */
+messagedialog {
+  border-radius: 14px;
+}
+.prop-icon {
+  margin: 8px;
+}
+
+/* ───── v0.2: correcciones visuales ───── */
+
+/* Cabeceras de la lista alineadas con el contenido de las celdas */
+columnview.file-list > header > button {
+  padding-left: 20px;
+}
+columnview.file-list > header > button:first-child {
+  padding-left: 40px;
+}
+
+/* Estados vacíos más discretos */
+statuspage.finder-empty > scrolledwindow > viewport > box > clamp > box > image,
+statuspage.finder-empty image.icon {
+  -gtk-icon-size: 64px;
+  opacity: 0.32;
+}
+statuspage.finder-empty .title {
+  font-size: 15px;
+  font-weight: 600;
+  opacity: 0.7;
+}
+statuspage.finder-empty .body {
+  opacity: 0.55;
+}
+
+/* Enlace roto o a archivo: icono atenuado */
+image.broken-link {
+  opacity: 0.45;
+}
+
+/* El título de la cabecera no debe resaltarse como un botón enorme */
+headerbar.finder-header .window-title,
+headerbar.finder-header stack > button.flat {
+  padding: 2px 10px;
+}
+
+/* ───── v0.3: semáforo propio y cabecera estilo Finder ───── */
+
+/* Cajas de tamaño fijo: ningún tema puede alargarlas */
+.traffic-lights {
+  min-height: 12px;
+}
+.traffic {
+  min-width: 12px;
+  min-height: 12px;
+  padding: 0;
+  margin: 0;
+  border-radius: 99px;
+  border: none;
+  background-image: none;
+  box-shadow: inset 0 0 0 1px alpha(black, 0.16);
+}
+.traffic image {
+  -gtk-icon-size: 8px;
+  min-width: 8px;
+  min-height: 8px;
+  opacity: 0;
+  color: alpha(black, 0.62);
+}
+.traffic-lights.hover .traffic image {
+  opacity: 1;
+}
+.traffic.close { background-color: #ff5f57; }
+.traffic.minimize { background-color: #febc2e; }
+.traffic.maximize { background-color: #28c840; }
+window:backdrop .traffic {
+  background-color: alpha(currentColor, 0.16);
+  box-shadow: inset 0 0 0 1px alpha(currentColor, 0.1);
+}
+window:backdrop .traffic image { opacity: 0; }
+
+/* Cabecera: botones planos y compactos, como la barra de herramientas de Finder */
+window.efiles headerbar.finder-header {
+  min-height: 52px;
+  padding: 0 10px 0 0;
+}
+window.efiles headerbar.finder-header button {
+  min-height: 28px;
+  padding: 0 8px;
+  border-radius: 7px;
+  box-shadow: none;
+  background-image: none;
+}
+window.efiles headerbar.finder-header button.flat,
+window.efiles headerbar.finder-header .nav-buttons > button {
+  background: transparent;
+}
+window.efiles headerbar.finder-header button.flat:hover,
+window.efiles headerbar.finder-header .nav-buttons > button:hover {
+  background: alpha(currentColor, 0.08);
+}
+window.efiles headerbar.finder-header .nav-buttons > button {
+  min-width: 26px;
+  padding: 0 5px;
+}
+window.efiles headerbar.finder-header .nav-buttons > button:disabled {
+  opacity: 0.35;
+}
+.finder-title {
+  font-weight: 700;
+  font-size: 14px;
+}
+window.efiles headerbar.finder-header button.title-button {
+  padding: 0 8px;
+}
+.finder-menu .menu-arrow {
+  -gtk-icon-size: 9px;
+  opacity: 0.55;
+}
+
+/* Selector de vista segmentado */
+.segmented {
+  background: alpha(currentColor, 0.07);
+  border-radius: 8px;
+  padding: 2px;
+  margin: 0 6px;
+}
+window.efiles headerbar.finder-header .segmented > button {
+  min-width: 30px;
+  min-height: 24px;
+  padding: 0 4px;
+  border-radius: 6px;
+  background: transparent;
+  box-shadow: none;
+}
+window.efiles headerbar.finder-header .segmented > button:checked {
+  background: @window_bg_color;
+  box-shadow: 0 1px 2px alpha(black, 0.22), 0 0 0 0.5px alpha(black, 0.12);
+}
+
+/* Buscador redondeado */
+window.efiles headerbar.finder-header searchentry.finder-search {
+  min-height: 28px;
+  border-radius: 8px;
+  background: alpha(currentColor, 0.07);
+  box-shadow: none;
+  margin-left: 4px;
+}
+window.efiles headerbar.finder-header searchentry.finder-search:focus-within {
+  background: @window_bg_color;
+  box-shadow: 0 0 0 3px alpha(@finder_accent, 0.45);
+}
+
+/* Cabecera de la barra lateral */
+.sidebar-header {
+  min-height: 52px;
+  background: transparent;
+}
+.sidebar-pane button.flat {
+  min-height: 26px;
+  min-width: 26px;
+  padding: 0;
+  border-radius: 7px;
+  color: alpha(currentColor, 0.62);
+}
+
+/* Encabezados de sección (Agrupar por…) */
+.name-cell.group-header label,
+.file-tile.group-header label {
+  font-weight: 700;
+  font-size: 13px;
+  color: alpha(currentColor, 0.75);
+}
+.file-tile.group-header {
+  padding-bottom: 2px;
+  border-bottom: 1px solid alpha(currentColor, 0.1);
+  background: none;
+}
+.file-tile.group-pad {
+  opacity: 0;
+}
+.name-cell.group-header {
+  padding-left: 2px;
+}
+
+/* ---- Selector de archivos del sistema ---- */
+window.efiles-chooser .chooser-bar {
+  padding: 10px 14px 12px 14px;
+}
+window.efiles-chooser .chooser-path {
+  min-width: 280px;
+}
+window.efiles-chooser listview.chooser-list {
+  background: transparent;
+}
+window.efiles-chooser listview.chooser-list > row {
+  border-radius: 6px;
+  margin: 1px 6px;
+}
+
+/* ---- Vistas de columnas y galería ---- */
+.columns-holder { background: transparent; }
+.column-pane { min-width: 230px; }
+.column-list { background: transparent; }
+.column-list > row { border-radius: 6px; margin: 1px 6px; }
+.column-preview .title-4 { margin-top: 4px; }
+.gallery-preview { margin: 12px; }
+.gallery-strip { background: transparent; }
+.gallery-strip > row { border-radius: 8px; margin: 4px 2px; }
+
+/* Aviso al navegar dentro de un archivo comprimido */
+.archive-banner {
+  padding: 6px 12px;
+  background: alpha(@accent_bg_color, 0.14);
+  border-bottom: 1px solid alpha(@accent_bg_color, 0.3);
+  font-size: 0.92em;
+}
+
+/* ───────── gestor de descargas ───────── */
+.downloads-toolbar { padding: 8px 12px; border-bottom: 1px solid alpha(currentColor, 0.1); }
+.downloads-list { background: transparent; }
+.downloads-list row.download-row { border-bottom: 1px solid alpha(currentColor, 0.07); }
+.downloads-list row.download-row:hover { background: alpha(currentColor, 0.035); }
+progressbar.download-bar trough { min-height: 6px; border-radius: 3px; }
+progressbar.download-bar progress { min-height: 6px; border-radius: 3px; }
+label.download-count {
+  font-size: 10px; font-weight: 700; color: white; background: @accent_bg_color;
+  border-radius: 8px; padding: 0 5px; min-width: 8px;
+}
+button.downloading image { color: @accent_color; }

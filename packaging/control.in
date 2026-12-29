@@ -1,0 +1,16 @@
+Package: efiles
+Version: @VERSION@
+Section: utils
+Priority: optional
+Architecture: @ARCH@
+Depends: libgtk-4-1 (>= 4.8), libadwaita-1-0 (>= 1.2), gvfs, shared-mime-info, adwaita-icon-theme, ca-certificates
+Recommends: xdg-desktop-portal, gvfs-backends, gvfs-fuse, librsvg2-common, ffmpegthumbnailer, poppler-utils, tinysparql | tracker3
+Replaces: explorador (<< 0.4.0)
+Conflicts: explorador (<< 0.4.0)
+Maintainer: Efiles <efiles@localhost>
+Homepage: https://localhost/efiles
+Description: Efiles, explorador de archivos con diseño de macOS
+ Efiles es un explorador de archivos para Linux escrito en Rust con GTK4 y libadwaita.
+ Vistas de iconos y lista, pestañas, búsqueda, papelera, deshacer,
+ gestor de descargas (varias conexiones, pausa y reanudación, extensión para navegadores),
+ compresión y extracción integradas (7z, ZIP, TAR, GZIP, XZ, BZIP2, WIM; RAR, ISO, CAB, DMG, VHD/VHDX, RPM y más), renombrado en lote, permisos, dispositivos y servidores remotos.

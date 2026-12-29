@@ -1,0 +1,11 @@
+{
+  "manifest_version": 2,
+  "name": "Efiles · Gestor de descargas",
+  "version": "0.8.4",
+  "description": "Envía las descargas de Firefox al gestor de descargas de Efiles (progreso, pausa, reanudar, elegir carpeta…).",
+  "icons": { "48": "icon48.png", "128": "icon128.png" },
+  "browser_specific_settings": { "gecko": { "id": "efiles-downloader@efiles.org", "strict_min_version": "91.0" } },
+  "permissions": ["downloads", "nativeMessaging", "cookies", "contextMenus", "storage", "<all_urls>"],
+  "background": { "scripts": ["background.js"], "persistent": false },
+  "browser_action": { "default_title": "Efiles: recogiendo descargas", "default_icon": { "48": "icon48.png" } }
+}
